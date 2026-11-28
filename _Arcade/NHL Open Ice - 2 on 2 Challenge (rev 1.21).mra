@@ -1,57 +1,91 @@
-<!-- NHL Open Ice dedicated profile for the shared cabinet-confirmed Wolf/DCS
-     master core. Runtime profile 0 selects the exact four-player controls,
-     development-528 PIC response, and Open Ice DSW layout (Test=bit15,
-     Cabinet=bit12). The stock revision-1.21 program ROMs are intentional;
-     the core supplies security, so an any-U64 bypass patch is unnecessary.
-     ROM data is user-supplied and CRC-checked. -->
 <misterromdescription>
-    <about author="blahm1d"/>
-    <rotation>horizontal</rotation>
-    <name>NHL Open Ice: 2 on 2 Challenge (rev 1.21)</name>
-    <setname>openice</setname>
-    <mameversion>0280</mameversion>
-    <year>1995</year>
-    <manufacturer>Midway</manufacturer>
-    <players>4</players>
-    <rbf>blahm1d_wolfunit</rbf>
-    <region>World</region>
-
-    <!-- Wolf master profile 0: Open Ice 2P/4P harness and development-528 PIC. -->
-    <rom index="3" md5="None"><part>00</part></rom>
-
-    <rom index="0" zip="openice.zip" md5="None">
-        <part name="open_ice_l1.21.u54" crc="e4225284"/>
-        <part name="open_ice_l1.21.u63" crc="97d308a3"/>
-    </rom>
-
-    <rom index="1" zip="openice.zip" md5="None">
-        <part name="open_ice_l1.2.u133" crc="8a81605c"/>
-        <part name="open_ice_l1.2.u132" crc="cfdd6702"/>
-        <part name="open_ice_l1.2.u131" crc="cc428eb7"/>
-        <part name="open_ice_l1.2.u130" crc="74c2d50c"/>
-        <part name="open_ice_l1.2.u129" crc="9e2ff012"/>
-        <part name="open_ice_l1.2.u128" crc="35d2e610"/>
-        <part name="open_ice_l1.2.u127" crc="bcbf19fe"/>
-        <part name="open_ice_l1.2.u126" crc="8e3106ae"/>
-        <part name="open_ice_l1.u125" crc="a7b54550"/>
-        <part name="open_ice_l1.u124" crc="7c02cb50"/>
-        <part name="open_ice_l1.u123" crc="d543bd9d"/>
-        <part name="open_ice_l1.u122" crc="3744d291"/>
-        <part name="open_ice_l1.2.u121" crc="acd2f7c7"/>
-        <part name="open_ice_l1.2.u120" crc="4295686a"/>
-        <part name="open_ice_l1.2.u119" crc="948b9b27"/>
-        <part name="open_ice_l1.2.u118" crc="9eaaf93e"/>
-    </rom>
-
-    <rom index="2" zip="openice.zip" md5="None">
-        <part name="open_ice_l1.2.u2" crc="8adb5aab"/>
-        <part name="open_ice_l1.u3" crc="11c61ad6"/>
-        <part name="open_ice_l1.u4" crc="04279290"/>
-        <part name="open_ice_l1.u5" crc="e90ad61f"/>
-    </rom>
-
-    <nvram index="4" size="49152"></nvram>
-
-    <buttons names="Turbo,Shoot / Block,Pass / Steal,Start,Coin"
-             default="A,X,Y,Start,Select" count="3"/>
+	<name>NHL Open Ice: 2 on 2 Challenge (rev 1.21)</name>
+	<mratimestamp>20261118</mratimestamp>
+	<mameversion>0289</mameversion>
+	<setname>openice</setname>
+	<year>1995</year>
+	<manufacturer>Midway</manufacturer>
+	<category>Sports / Hockey</category>
+	<rbf>Gm0rk_Midway-Wolf-Unit</rbf>
+	<remark>4 players</remark>
+	<buttons names="Turbo,Shoot / Block,Pass / Steal,Start,Coin,Test,Pause" default="R,B,A,Start,Select,-,-"/>
+	<romstruct>
+0x000000 program ROM (1 MB, 16-bit little endian)
+0x100000 DCS sound ROMs (4 x 1 MB, MAME region bytes 0, 2, 4, ...)
+0x500000 security PIC (8 KB)
+0x502000 graphics (4 x 4 MB slots of MAME's video region: 0 1 2 3 -- -- -- --)
+	</romstruct>
+	<rom index="1">
+		<part>03 00 01 02 03 FF FF FF FF FF 00 00 00 00 00 00 00 00 B4 1F 01 00 C0 00 00 00 00 00 5E 6D 03 00 00 00 00 00 00 00 00 00</part>
+	</rom>
+	<rom index="0" zip="openice.zip" md5="7dff06ddcef8d79a3cd9c2017b83b6f6">
+		<!-- program ROM -->
+		<interleave output="16">
+			<part crc="e4225284" name="open_ice_l1.21.u54" map="01"/>
+			<part crc="97d308a3" name="open_ice_l1.21.u63" map="10"/>
+		</interleave>
+		<!-- DCS sound ROMs -->
+		<part crc="8adb5aab" name="open_ice_l1.2.u2"/>
+		<part crc="11c61ad6" name="open_ice_l1.u3"/>
+		<part crc="04279290" name="open_ice_l1.u4"/>
+		<part crc="e90ad61f" name="open_ice_l1.u5"/>
+		<!-- security PIC -->
+		<part repeat="0x2000">00</part>
+		<!-- graphics -->
+		<interleave output="32">
+			<part crc="8a81605c" name="open_ice_l1.2.u133" map="0001"/>
+			<part crc="cfdd6702" name="open_ice_l1.2.u132" map="0010"/>
+			<part crc="cc428eb7" name="open_ice_l1.2.u131" map="0100"/>
+			<part crc="74c2d50c" name="open_ice_l1.2.u130" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="9e2ff012" name="open_ice_l1.2.u129" map="0001"/>
+			<part crc="35d2e610" name="open_ice_l1.2.u128" map="0010"/>
+			<part crc="bcbf19fe" name="open_ice_l1.2.u127" map="0100"/>
+			<part crc="8e3106ae" name="open_ice_l1.2.u126" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="a7b54550" name="open_ice_l1.u125" map="0001"/>
+			<part crc="7c02cb50" name="open_ice_l1.u124" map="0010"/>
+			<part crc="d543bd9d" name="open_ice_l1.u123" map="0100"/>
+			<part crc="3744d291" name="open_ice_l1.u122" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="acd2f7c7" name="open_ice_l1.2.u121" map="0001"/>
+			<part crc="4295686a" name="open_ice_l1.2.u120" map="0010"/>
+			<part crc="948b9b27" name="open_ice_l1.2.u119" map="0100"/>
+			<part crc="9eaaf93e" name="open_ice_l1.2.u118" map="1000"/>
+		</interleave>
+	</rom>
+	<nvram index="2" size="49152"/>
+	<cheats size="8" max="16">
+		<cheat name="Infinite Time">
+			D1A3 1200 0A00 FF00
+			DAA3 1200 0A00 FF00
+		</cheat>
+		<cheat name="Team 1 Score always 0">
+			FB82 1200 0000 FF00
+		</cheat>
+		<cheat name="Team 1 Score always 99">
+			FB82 1200 6300 FF00
+		</cheat>
+		<cheat name="Team 1 Set Score 0 Now!">
+			FB82 1280 0000 FF00
+		</cheat>
+		<cheat name="Team 1 Set Score 99 Now!">
+			FB82 1280 6300 FF00
+		</cheat>
+		<cheat name="Team 2 Score always 0">
+			FF82 1200 0000 FF00
+		</cheat>
+		<cheat name="Team 2 Score always 99">
+			FF82 1200 6300 FF00
+		</cheat>
+		<cheat name="Team 2 Set Score 0 Now!">
+			FF82 1280 0000 FF00
+		</cheat>
+		<cheat name="Team 2 Set Score 99 Now!">
+			FF82 1280 6300 FF00
+		</cheat>
+	</cheats>
 </misterromdescription>

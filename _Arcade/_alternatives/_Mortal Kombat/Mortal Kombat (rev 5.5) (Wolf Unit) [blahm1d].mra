@@ -2,8 +2,8 @@
 <misterromdescription>
     <about author="Asure"/>
     <rotation>horizontal</rotation>
-    <name>Mortal Kombat (rev 5.5) (Wolf Unit)</name>
-    <setname>mk_wolf</setname>
+    <name>Mortal Kombat (rev 5.5) (Wolf Unit) [blahm1d]</name>
+    <setname>mk_wolf_blahm1d</setname>
     <mameversion>0280</mameversion>
     <year>1992</year>
     <manufacturer>Midway</manufacturer>

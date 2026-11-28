@@ -1,0 +1,61 @@
+<misterromdescription>
+	<name>WWF: Wrestlemania (proto 2.01 06/07/95)</name>
+	<mratimestamp>20261127</mratimestamp>
+	<mameversion>0289</mameversion>
+	<setname>wwfmaniap</setname>
+	<year>1995</year>
+	<manufacturer>Midway</manufacturer>
+	<category>Fighter / Versus</category>
+	<rbf>Gm0rk_Midway-Wolf-Unit</rbf>
+	<remark>2 players</remark>
+	<buttons names="Punch,Defense,Power Punch,Kick,Power Kick,Start,Coin,Test,Pause" default="Y,R,X,B,A,Start,Select,-,-"/>
+	<romstruct>
+0x000000 program ROM (1 MB, 16-bit little endian)
+0x100000 DCS sound ROMs (4 x 1 MB, MAME region bytes 0, 2, 4, ...)
+0x500000 security PIC (8 KB)
+0x502000 graphics (4 x 4 MB slots of MAME's video region: 0 1 2 3 -- -- -- --)
+	</romstruct>
+	<rom index="1">
+		<part>02 00 01 02 03 FF FF FF FF FF 00 00 BE DF 00 10 00 00 00 00 00 00 00 00 00 00 00 00 95 C5 00 2C 6B 01 00 00 00 00 00 00 00 00</part>
+	</rom>
+	<rom index="0" zip="wwfmaniap.zip|wwfmania.zip" md5="57cab4dbac3c6bf76ae4f62cc94d6784" type="merged">
+		<!-- program ROM -->
+		<interleave output="16">
+			<part crc="a3d0b6d1" name="wwf_game_rom_p2.01.u54" map="01"/>
+			<part crc="22b80ae4" name="wwf_game_rom_p2.01.u63" map="10"/>
+		</interleave>
+		<!-- DCS sound ROMs -->
+		<part crc="a9acb250" name="wwf_music-spch_l1.u2"/>
+		<part crc="9442b6c9" name="wwf_music-spch_l1.u3"/>
+		<part crc="cee78fac" name="wwf_music-spch_l1.u4"/>
+		<part crc="5b31fd40" name="wwf_music-spch_l1.u5"/>
+		<!-- security PIC -->
+		<part repeat="0x2000">00</part>
+		<!-- graphics -->
+		<interleave output="32">
+			<part crc="5e1b1e3d" name="wwf_image_rom_l1.u133" map="0001"/>
+			<part crc="5943b3b2" name="wwf_image_rom_l1.u132" map="0010"/>
+			<part crc="0815db22" name="wwf_image_rom_l1.u131" map="0100"/>
+			<part crc="9ee9a145" name="wwf_image_rom_l1.u130" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="c644c2f4" name="wwf_image_rom_l1.u129" map="0001"/>
+			<part crc="fcda4e9a" name="wwf_image_rom_l1.u128" map="0010"/>
+			<part crc="45be7428" name="wwf_image_rom_l1.u127" map="0100"/>
+			<part crc="eaa276a8" name="wwf_image_rom_l1.u126" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="a19ebeed" name="wwf_image_rom_l1.u125" map="0001"/>
+			<part crc="dc7d3dbb" name="wwf_image_rom_l1.u124" map="0010"/>
+			<part crc="e0ade56f" name="wwf_image_rom_l1.u123" map="0100"/>
+			<part crc="2800c78d" name="wwf_image_rom_l1.u122" map="1000"/>
+		</interleave>
+		<interleave output="32">
+			<part crc="a28ffcba" name="wwf_image_rom_l1.u121" map="0001"/>
+			<part crc="3a05d371" name="wwf_image_rom_l1.u120" map="0010"/>
+			<part crc="97ffa659" name="wwf_image_rom_l1.u119" map="0100"/>
+			<part crc="46668e97" name="wwf_image_rom_l1.u118" map="1000"/>
+		</interleave>
+	</rom>
+	<nvram index="2" size="49152"/>
+</misterromdescription>
