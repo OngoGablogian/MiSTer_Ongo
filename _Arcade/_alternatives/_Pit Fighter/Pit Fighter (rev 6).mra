@@ -1,7 +1,7 @@
 <misterromdescription>
     <name>Pit Fighter (rev 6)</name>
     <mratimestamp>20261112</mratimestamp>
-    <mameversion>0264</mameversion>
+    <mameversion>0289</mameversion>
     <setname>pitfight6</setname>
     <year>1990</year>
     <manufacturer>Atari Games</manufacturer>
@@ -24,7 +24,7 @@ SDRAM layout, the same for every Atari G1 set (unused space is zero-filled):
 390000 - 3905FF  1.5K  motion object PROMs
     </romstruct>
 
-    <rom index="0" zip="pitfight6.zip|pitfight.zip" md5="abbd3d436d926b39d0aa304ba3371448">
+    <rom index="0" zip="pitfight5.zip|pitfight6.zip|pitfight.zip" md5="abbd3d436d926b39d0aa304ba3371448">
 
         <!-- $000000  68000 program -->
         <interleave output="16">

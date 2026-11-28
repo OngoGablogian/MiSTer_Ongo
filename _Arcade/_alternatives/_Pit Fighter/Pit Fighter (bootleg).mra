@@ -1,7 +1,7 @@
 <misterromdescription>
     <name>Pit Fighter (bootleg)</name>
     <mratimestamp>20261112</mratimestamp>
-    <mameversion>0264</mameversion>
+    <mameversion>0289</mameversion>
     <setname>pitfightb</setname>
     <year>1990</year>
     <manufacturer>bootleg</manufacturer>
@@ -24,7 +24,7 @@ SDRAM layout, the same for every Atari G1 set (unused space is zero-filled):
 390000 - 3905FF  1.5K  motion object PROMs
     </romstruct>
 
-    <rom index="0" zip="pitfightb.zip|pitfight.zip" md5="3d829728bdb0b05db5de65e058534df6">
+    <rom index="0" zip="pitfight2.zip|pitfightb.zip|pitfight.zip" md5="3d829728bdb0b05db5de65e058534df6">
 
         <!-- $000000  68000 program -->
         <interleave output="16">
@@ -32,8 +32,8 @@ SDRAM layout, the same for every Atari G1 set (unused space is zero-filled):
             <part name="pit7.bin" crc="a9e7163a" map="10"/>
         </interleave>
         <interleave output="16">
-            <part name="pit8.bin" crc="b74a8258" map="01"/>
-            <part name="pit6.bin" crc="40204ecd" map="10"/>
+            <part name="136081-2030.15d" crc="b74a8258" map="01"/>
+            <part name="136081-2031.15b" crc="40204ecd" map="10"/>
         </interleave>
         <part repeat="262144">00</part>
 
