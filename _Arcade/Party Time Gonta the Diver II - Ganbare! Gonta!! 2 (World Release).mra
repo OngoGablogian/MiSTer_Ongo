@@ -21,17 +21,17 @@
 
 <misterromdescription>
     <about author="andrea bogazzi" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
-    <rotation>horizontal</rotation>
-    <name>Magical Drop (Japan, Master Version 1.5, 1995.06.21)</name>
-    <setname>magdrop</setname>
+    <rotation>vertical (cw)</rotation>
+    <name>Party Time: Gonta the Diver II - Ganbare! Gonta!! 2 (World Release)</name>
+    <setname>prtytime</setname>
     <mameversion>0288</mameversion>
     <year>1995</year>
-    <manufacturer>Data East Corporation</manufacturer>
+    <manufacturer>Mitchell</manufacturer>
     <players>2</players>
-    <rbf>Meathax_Simple156</rbf>
-    <joystick>4</joystick>
+    <rbf>Deco156Simple</rbf>
+    <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="magdrop.zip|chainrec.zip" md5="None" address="0x30000000">
+    <rom index="0" zip="prtytime.zip" md5="None">
         <!-- 
   0[0]: jm         Joe & Mac Returns
   0[1]: cr         Chain Reaction
@@ -40,39 +40,40 @@
   0[4]: cn         Charlie Ninja
   0[5]: hv         Heavy Smash -->
         <part>
-            04 00 00 00 00 00 00 00
+            00 00 00 00 00 00 00 00
             00 00 00 00 00 00 00 00
         </part>
         <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
         <interleave output="16">
-            <part name="re00-2.e1" crc="7138f10f" map="12"/>
+            <part name="pz_00-0.1e" crc="ec715c87" map="12"/>
         </interleave>
         <part repeat="0x80000"> FF</part>
         <!-- JTFRAME_BA1_START -->
         <!-- tiles - starts at 0x100000 - length 0x200000 (21 bits) -->
-        <part name="mcc-00" crc="646b03ec"/>
-        <part repeat="0x100000"> FF</part>
-        <!-- JTFRAME_BA2_START -->
+        <part name="mcb-00.9a" crc="c48a4f2b"/>
         <!-- PCM1_START -->
+        <!-- JTFRAME_BA2_START -->
         <!-- oki1 - starts at 0x300000 - length 0x80000 (19 bits) -->
-        <part name="mcc-04" crc="86ee6ade"/>
+        <part name="pz_01-0.13h" crc="8925bce2"/>
         <part repeat="0x40000"> FF</part>
         <!-- PCM2_START -->
         <!-- oki2 - starts at 0x380000 - length 0x200000 (21 bits) -->
-        <part name="mcc-03" crc="da2ebba0"/>
-        <part repeat="0x100000"> FF</part>
+        <part name="mcb-04.12f" crc="e23d3590"/>
         <!-- JTFRAME_BA3_START -->
-        <!-- sprites - starts at 0x580000 - length 0x200000 (21 bits) -->
-        <part name="mcc-02.a14" crc="d0f97126"/>
-        <part name="mcc-01.a13" crc="13d88745"/>
-        <!-- Total 0x780000 bytes - 7680 kBytes -->
+        <!-- sprites - starts at 0x580000 - length 0x800000 (23 bits) -->
+        <part name="mcb-05.14h" crc="81540cfb"/>
+        <part name="mcb-03.14d" crc="0aef73af"/>
+        <part name="mcb-02.14a" crc="423cfb38"/>
+        <part name="mcb-01.13a" crc="06f40a57"/>
+        <!-- Total 0xD80000 bytes - 13824 kBytes -->
     </rom>
-    <rom index="2" zip="magdrop.zip|chainrec.zip">
-        <part name="93c45.2h" crc="16ce8d2d"/>
+    <rom index="2" zip="prtytime.zip">
+        <part name="eeprom-prtytime.bin" crc="105700da"/>
     </rom>
     <nvram index="2" size="128"/>
+    <!-- Vertical screen. -->
     <rom index="1">
-        <part>00 80</part>
+        <part>01 80</part>
     </rom>
-    <buttons names="Grab,Throw,-,Start,Coin" default="A,B,Start,Select" count="2"/>
+    <buttons names="Dive in,Dive out,-,Start,Coin,Core credits" default="A,B,Start,Select,-" count="2"/>
 </misterromdescription>

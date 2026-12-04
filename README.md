@@ -59,7 +59,7 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Daikaiju no Gyakushu (Giant Monster Counterattack)](https://www.patreon.com/Meathax/posts/daikaiju-no-173613372)                |
 | [Data East Liberation Hardware](https://www.patreon.com/Meathax/posts/boomer-rangr-b-172526836)                                  |
 | [Data East MLC](https://github.com/ppriest/Arcade-DecoMLC_MiSTer)                                                                |
-| [Data East Simple 156](https://www.patreon.com/Meathax/posts/heavy-smash-drop-172946929)                                         |
+| [Data East Simple 156](https://github.com/MiSTer-devel/Arcade-Deco156Simple_Mister)                                              |
 | [DECO-8](https://www.patreon.com/Meathax/posts/deco-8-bit-10-173059632)                                                          |
 | [Deniam-16](https://github.com/kyledlester/Deniam_MiSTer_FPGA)                                                                   |
 | [Devastators / The Main Event](https://www.patreon.com/Meathax/posts/devastators-main-172711008)                                 |

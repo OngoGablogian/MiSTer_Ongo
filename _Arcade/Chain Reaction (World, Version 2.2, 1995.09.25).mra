@@ -22,16 +22,16 @@
 <misterromdescription>
     <about author="andrea bogazzi" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
     <rotation>horizontal</rotation>
-    <name>Heavy Smash (Europe version -2, 1993/06/30)</name>
-    <setname>hvysmsh</setname>
+    <name>Chain Reaction (World, Version 2.2, 1995.09.25)</name>
+    <setname>chainrec</setname>
     <mameversion>0288</mameversion>
-    <year>1993</year>
+    <year>1995</year>
     <manufacturer>Data East Corporation</manufacturer>
     <players>2</players>
-    <rbf>Meathax_Simple156</rbf>
-    <joystick>8</joystick>
+    <rbf>Deco156Simple</rbf>
+    <joystick>4</joystick>
     <region>World</region>
-    <rom index="0" zip="hvysmsh.zip" md5="None" address="0x30000000">
+    <rom index="0" zip="chainrec.zip" md5="None" asm_md5="506c608c6c227b42befa8b582999b512">
         <!-- 
   0[0]: jm         Joe & Mac Returns
   0[1]: cr         Chain Reaction
@@ -40,47 +40,45 @@
   0[4]: cn         Charlie Ninja
   0[5]: hv         Heavy Smash -->
         <part>
-            20 00 00 00 00 00 00 00
+            02 00 00 00 00 00 00 00
             00 00 00 00 00 00 00 00
         </part>
         <!-- maincpu - starts at 0x0 - length 0x100000 (20 bits) -->
-        <interleave output="32">
-            <part name="lt01-2.3j" crc="ce2a75e2" map="0012" length="0x80000"/>
-            <part name="lt00-2.2j" crc="f6e10fc0" map="1200" length="0x80000"/>
+        <interleave output="16">
+            <part name="e1" crc="8a8340ef" map="12"/>
         </interleave>
+        <part repeat="0x80000"> FF</part>
         <!-- JTFRAME_BA1_START -->
         <!-- tiles - starts at 0x100000 - length 0x200000 (21 bits) -->
-        <part name="mbg-00.9a" crc="7d94eb16"/>
+        <part name="mcc-00" crc="646b03ec"/>
+        <part repeat="0x100000"> FF</part>
         <!-- JTFRAME_BA2_START -->
         <!-- PCM1_START -->
         <!-- oki1 - starts at 0x300000 - length 0x80000 (19 bits) -->
-        <part name="mbg-03.10k" crc="4b809420"/>
+        <part name="mcc-04" crc="86ee6ade"/>
+        <part repeat="0x40000"> FF</part>
         <!-- PCM2_START -->
         <!-- oki2 - starts at 0x380000 - length 0x200000 (21 bits) -->
-        <part name="mbg-04.11k" crc="2281c758"/>
+        <part name="mcc-03" crc="da2ebba0"/>
+        <part repeat="0x100000"> FF</part>
         <!-- JTFRAME_BA3_START -->
-        <!-- sprites - starts at 0x580000 - length 0x800000 (23 bits) -->
-        <part name="mbg-02.11a" crc="0cc16440"/>
-        <part repeat="0x200000"> FF</part>
-        <part name="mbg-01.10a" crc="bcd7fb29"/>
-        <part repeat="0x200000"> FF</part>
-        <!-- Total 0xD80000 bytes - 13824 kBytes -->
+        <!-- sprites - starts at 0x580000 - length 0x200000 (21 bits) -->
+        <interleave output="16">
+            <part name="u3" crc="92659721" map="01"/>
+            <part name="u4" crc="e304eb32" map="10"/>
+        </interleave>
+        <interleave output="16">
+            <part name="u5" crc="1b6f01ea" map="01"/>
+            <part name="u6" crc="531a56f2" map="10"/>
+        </interleave>
+        <!-- Total 0x780000 bytes - 7680 kBytes -->
     </rom>
-    <rom index="2">
-        <part>
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
-</part>
+    <rom index="2" zip="chainrec.zip">
+        <part name="eeprom-chainrec.bin" crc="b6da3fbf"/>
     </rom>
     <nvram index="2" size="128"/>
     <rom index="1">
         <part>00 80</part>
     </rom>
-    <buttons names="Shoot-Tackle,Jump,Pass-Weapon,Start,Coin" default="A,B,X,Start,Select" count="3"/>
+    <buttons names="Pull in the balloons,Shoot out the balloons,-,Start,Coin,Core credits" default="A,B,Start,Select,-" count="2"/>
 </misterromdescription>

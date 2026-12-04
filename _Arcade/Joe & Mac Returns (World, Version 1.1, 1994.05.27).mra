@@ -22,16 +22,16 @@
 <misterromdescription>
     <about author="andrea bogazzi" webpage="https://patreon.com/jotego" twitter="@topapate" source="https://jotego/jtcores"/>
     <rotation>horizontal</rotation>
-    <name>Joe &amp; Mac Returns (World, Master Version 1.1, 1994.05.27)</name>
+    <name>Joe &amp; Mac Returns (World, Version 1.1, 1994.05.27)</name>
     <setname>joemacr</setname>
     <mameversion>0288</mameversion>
     <year>1994</year>
     <manufacturer>Data East Corporation</manufacturer>
     <players>2</players>
-    <rbf>Meathax_Simple156</rbf>
+    <rbf>Deco156Simple</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="joemacr.zip" md5="None" address="0x30000000">
+    <rom index="0" zip="joemacr.zip" md5="None">
         <!-- 
   0[0]: jm         Joe & Mac Returns
   0[1]: cr         Chain Reaction
@@ -83,5 +83,5 @@ FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
     <rom index="1">
         <part>00 80</part>
     </rom>
-    <buttons names="Club Attack,Jump,-,Start,Coin" default="A,B,Start,Select" count="2"/>
+    <buttons names="Attack,Jump,-,Start,Coin,Core credits" default="A,B,Start,Select,-" count="2"/>
 </misterromdescription>

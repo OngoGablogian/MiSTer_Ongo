@@ -28,10 +28,10 @@
     <year>1995</year>
     <manufacturer>Mitchell</manufacturer>
     <players>2</players>
-    <rbf>Meathax_Simple156</rbf>
+    <rbf>Deco156Simple</rbf>
     <joystick>8</joystick>
     <region>World</region>
-    <rom index="0" zip="charlien.zip" md5="None" address="0x30000000">
+    <rom index="0" zip="charlien.zip" md5="None">
         <!-- 
   0[0]: jm         Joe & Mac Returns
   0[1]: cr         Chain Reaction
@@ -82,5 +82,5 @@ FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF FF
     <rom index="1">
         <part>00 80</part>
     </rom>
-    <buttons names="Attack,Jump,-,Start,Coin" default="A,B,Start,Select" count="2"/>
+    <buttons names="Shot,Jump,-,Start,Coin,Core credits" default="A,B,Start,Select,-" count="2"/>
 </misterromdescription>
