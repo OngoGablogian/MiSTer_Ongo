@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Special Criminal Investigation (Japan)</name>
+  <setname>scij</setname>
+  <year>1989</year>
+  <manufacturer>Taito</manufacturer>
+  <rbf>KA_SCI</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Accelerator,Brake,Turbo,Shift,Fire,Start,Coin" default="A,B,X,Y,R,Start,Select"/>
+  <rom index="0" zip="scij.zip|sci.zip" md5="bc3585771d12447fe9852a8f7f393a04">
+    <interleave output="16">
+      <part name="c09-37.43" crc="0fecea17" map="10"/>
+      <part name="c09-38.40" crc="e46ebd9b" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c09-40.38" crc="1a4e2eab" map="10"/>
+      <part name="c09-39.41" crc="de87bcb9" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c09-33.6" crc="cf4e6c5b" map="10"/>
+      <part name="c09-32.5" crc="a4713719" map="01"/>
+    </interleave>
+    <part repeat="0x20000">FF</part>
+    <part name="c09-27.31" crc="cd161dca"/>
+    <part repeat="0x20000">FF</part>
+    <part name="c09-05.16" crc="890b38f0"/>
+    <part repeat="0x80000">FF</part>
+    <interleave output="64">
+      <part name="c09-04.52" crc="2cbb3c9b" map="00000021"/>
+      <part name="c09-02.54" crc="a83a0389" map="00002100"/>
+      <part name="c09-03.53" crc="a31d0e80" map="00210000"/>
+      <part name="c09-01.55" crc="64bfea10" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <part name="c09-06.37" crc="12df6d7b"/>
+    <part name="c09-07.15" crc="963bc82b"/>
+    <part name="c09-10.42" crc="ad78bf46"/>
+    <part name="c09-09.43" crc="6a655c00"/>
+    <part name="c09-08.44" crc="7ddfc316"/>
+    <part name="c09-11.29" crc="6b1a11e1"/>
+  </rom>
+  <rom index="1">
+    <part>01</part>
+  </rom>
+  <rom index="3">
+    <part>00 00 00 00 FF FF 00 04 00 04 00 01 00 FF 10 00 00 10 15 00 00 28 02 51 00 10 16 4E 00 04 02 80</part>
+  </rom>
+  <nvram index="4" size="44"/>
+</misterromdescription>

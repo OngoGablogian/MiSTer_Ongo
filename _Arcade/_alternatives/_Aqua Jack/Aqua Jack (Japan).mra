@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Aqua Jack (Japan)</name>
+  <setname>aquajackj</setname>
+  <year>1990</year>
+  <manufacturer>Taito</manufacturer>
+  <rbf>KA_AquaJack</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Fire,Missile,Jump,Accelerator,Start,Coin" default="B,A,Y,X,Start,Select"/>
+  <rom index="0" zip="aquajackj.zip|aquajack.zip" md5="98d1c723d5efa382508be8ffc26b8ef6">
+    <interleave output="16">
+      <part name="b77-22.ic31" crc="67400dde" map="10"/>
+      <part name="b77-21.ic17" crc="23436845" map="01"/>
+    </interleave>
+    <part repeat="0x40000">FF</part>
+    <interleave output="16">
+      <part name="b77-24.ic69" crc="95e643ed" map="10"/>
+      <part name="b77-23.ic67" crc="395a7d1c" map="01"/>
+    </interleave>
+    <part name="b77-20.ic54" crc="84ba54b7"/>
+    <part repeat="0x30000">FF</part>
+    <part name="b77-05.ic105" crc="7238f0ff"/>
+    <part repeat="0x80000">FF</part>
+    <interleave output="64">
+      <part name="b77-04.ic16" crc="bed0be6c" map="00000021"/>
+      <part name="b77-03.ic15" crc="9a3030a7" map="00002100"/>
+      <part name="b77-02.ic14" crc="daea0d2e" map="00210000"/>
+      <part name="b77-01.ic13" crc="cdab000d" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <part name="b77-06.ic39" crc="ce2aed00"/>
+    <part name="b77-07.ic33" crc="7db1fc5e"/>
+    <part name="b77-09.ic58" crc="948e5ad9"/>
+    <part repeat="0x80000">FF</part>
+    <part name="b77-08.ic57" crc="119b9485"/>
+  </rom>
+  <rom index="1">
+    <part>01</part>
+  </rom>
+  <rom index="3">
+    <part>00 00 00 00 FF FF 00 04 00 04 00 01 00 FF 10 00 00 10 01 60 7C 00 02 00</part>
+  </rom>
+  <nvram index="4" size="124"/>
+</misterromdescription>

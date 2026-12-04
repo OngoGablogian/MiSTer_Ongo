@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Continental Circus (Japan)</name>
+  <setname>contcircj</setname>
+  <year>1987</year>
+  <manufacturer>Taito</manufacturer>
+  <rbf>KA_ContinentalCircus</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Accelerator,Brake,Shift,Start,Coin" default="A,B,X,Start,Select"/>
+  <rom index="0" zip="contcircj.zip|contcirc.zip" md5="7164afc8250ad0fbfc7e3254ffa48611">
+    <interleave output="16">
+      <part name="b33-19.ic25" crc="b85360c8" map="10"/>
+      <part name="b33-20.ic26" crc="9f88378b" map="01"/>
+    </interleave>
+    <part repeat="0x40000">FF</part>
+    <interleave output="16">
+      <part name="b33-21-2.ic35" crc="2723f9e3" map="10"/>
+      <part name="b33-22-2.ic36" crc="da8d604d" map="01"/>
+    </interleave>
+    <part name="b33-30.11" crc="d8746234"/>
+    <part repeat="0x30000">FF</part>
+    <part name="b33-02.57" crc="f6fb3ba2"/>
+    <part repeat="0x80000">FF</part>
+    <interleave output="64">
+      <part name="b33-06" crc="2cb40599" map="00000021"/>
+      <part name="b33-05" crc="bddf9eea" map="00002100"/>
+      <part name="b33-04" crc="8df866a2" map="00210000"/>
+      <part name="b33-03" crc="4f6c36d9" map="21000000"/>
+    </interleave>
+    <part repeat="0x200000">FF</part>
+    <part name="b33-07.64" crc="151e1f52"/>
+    <part name="b33-01.3" crc="f11f2be8"/>
+    <part name="b33-09.18" crc="1e6724b5"/>
+    <part name="b33-10.17" crc="e9ce03ab"/>
+    <part repeat="0x80000">FF</part>
+    <part name="b33-08.19" crc="caa1c4c8"/>
+  </rom>
+  <rom index="1">
+    <part>01</part>
+  </rom>
+  <rom index="3">
+    <part>00 00 00 00 FF FF 00 04 00 04 00 01 00 FF 10 00 00 08 30 68 02 58 00 00 00 08 45 82 00 04 00 E0</part>
+  </rom>
+  <nvram index="4" size="604"/>
+</misterromdescription>
