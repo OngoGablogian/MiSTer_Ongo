@@ -164,6 +164,7 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Pushman](https://www.patreon.com/bazset/posts/pushman-1990-172953620)                                                           |
 | [R-Shark / Super-X (Dooyong)](https://github.com/kyledlester/R_Shark_Super_X_MiSTer)                                             |
 | [Race Drivin'](https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer)                                                               |
+| [Racing Beat](https://github.com/KAXVI/MiSTerFPGA_KA-Core#racing-beat-1991)                                                      |
 | [Reaktor](https://www.patreon.com/bazset/posts/reaktor-1987-172959189)                                                           |
 | [Return of the Jedi](https://github.com/Usquebagh/Arcade-Jedi_MiSTer)                                                            |
 | [Round Up 5 - Super Delta Force](https://www.patreon.com/bazset/posts/round-up-5-super-174367571)                                |

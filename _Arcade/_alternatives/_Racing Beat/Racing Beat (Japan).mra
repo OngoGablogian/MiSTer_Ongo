@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Racing Beat (Japan)</name>
+  <setname>racingbj</setname>
+  <year>1991</year>
+  <manufacturer>Taito</manufacturer>
+  <rbf>KA_RacingBeat</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Accelerator,Brake,Pit In,Shift,Start,Coin" default="A,B,X,Y,Start,Select"/>
+  <rom index="0" zip="racingbj.zip|racingb.zip" md5="cba6c3fae6d93e3e637089d949b6f2bb">
+    <interleave output="16">
+      <part name="c84-107.ic3" crc="520aa110" map="10"/>
+      <part name="c84-109.ic5" crc="7ec710de" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c84-104.2" crc="37077fc6" map="10"/>
+      <part name="c84-108.ic4" crc="a2afb0ee" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c84-99.35" crc="24778f40" map="10"/>
+      <part name="c84-100.36" crc="2b99258a" map="01"/>
+    </interleave>
+    <part name="c84-101.42" crc="9322106e"/>
+    <part repeat="0x20000">FF</part>
+    <interleave output="32">
+      <part name="c84-90.12" crc="83ee0e8d" map="0021"/>
+      <part name="c84-89.11" crc="aae43c87" map="2100"/>
+    </interleave>
+    <interleave output="64">
+      <part name="c84-92.25" crc="56e8fd55" map="00000021"/>
+      <part name="c84-94.33" crc="6117c19b" map="00002100"/>
+      <part name="c84-91.23" crc="b1b0146c" map="00210000"/>
+      <part name="c84-93.31" crc="8837bb4e" map="21000000"/>
+    </interleave>
+    <part name="c84-88.3" crc="edd1f49c"/>
+    <part name="c84-84.12" crc="34dc486b"/>
+    <part name="c84-86.33" crc="98d9771e"/>
+    <part name="c84-87.46" crc="9c1dd80c"/>
+    <part name="c84-85.31" crc="24cd838d"/>
+  </rom>
+  <rom index="1">
+    <part>01</part>
+  </rom>
+  <rom index="3">
+    <part>00 00 00 00 FF FF 00 04 00 04 00 01 00 FF 10 00 00 11 56 24 00 10 00 EE 00 11 62 5C 01 40 00 40</part>
+  </rom>
+  <nvram index="4" size="336"/>
+</misterromdescription>
