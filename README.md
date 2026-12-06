@@ -302,6 +302,7 @@ main=MiSTer_Marty
 | [DoDonPachi (Ship Color Hack)](https://epozzobon.it/re/ddonpach/patcher)                                                                      |
 | [DoDonPachi (Ship Color No BGM)](https://epozzobon.it/re/ddonpach/patcher)                                                                    |
 | [DoDonPachi Trainer (v1.11)](https://github.com/alamone/ddonpachj-trainer)                                                                    |
+| [DoDonPachi Dai-Ou-Jou - Blue Label Arrange](https://retro-meister.github.io/ddpdoj-blue-label/)                                              |
 | [Flying Shark (Visibility Hack)](https://www.romhacking.net/hacks/9236/)                                                                      |
 | [Gradius II (ver.xh)](https://github.com/Toryalai1/Arcade_Offset/tree/main/release/_Arcade%20Offset/_Gradius%20II)                            |
 | [Ibara Kuro Black Label - Show Time](https://github.com/GalaxyBrian/Ibara_Showtime_Patcher)                                                   |
