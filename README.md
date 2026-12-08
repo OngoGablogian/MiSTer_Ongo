@@ -64,6 +64,7 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Deniam-16](https://github.com/kyledlester/Deniam_MiSTer_FPGA)                                                                   |
 | [Devastators / The Main Event](https://www.patreon.com/Meathax/posts/devastators-main-172711008)                                 |
 | [Diamond Run](https://www.patreon.com/bazset/posts/diamond-run-1989-173025505)                                                   |
+| [Double Axle / Power Wheels](https://github.com/KAXVI/MiSTerFPGA_KA-Core#power-wheels--double-axle-1991)                         |
 | [Dr. Micro](https://github.com/meathax/drmicro)                                                                                  |
 | [DVK MC1201](https://github.com/xolod79/MC1201)                                                                                  |
 | [Electronic Devices Italy / Ecogames Hardware](https://www.patreon.com/Meathax/posts/s-p-y-special-y-172508459)                  |

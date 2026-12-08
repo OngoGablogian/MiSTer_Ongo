@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Double Axle (US, Rev 1, Linkable)</name>
+  <setname>dblaxleul</setname>
+  <year>1991</year>
+  <manufacturer>Taito America</manufacturer>
+  <rbf>KA_DoubleAxle</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Accelerator,Brake,Nitro,Shift,Reverse,Start,Coin" default="A,B,X,Y,R,Start,Select"/>
+  <rom index="0" zip="dblaxleul.zip|dblaxle.zip" md5="3e4692b7a5a16ae6efc0597e8188c4fc">
+    <interleave output="16">
+      <part name="c78_41-1.2" crc="cf297fe4" map="10"/>
+      <part name="c78_43-1.4" crc="38a8bad6" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c78_42-1.3" crc="4124ab2b" map="10"/>
+      <part name="c78_44-1.5" crc="50a55b6e" map="01"/>
+    </interleave>
+    <interleave output="16">
+      <part name="c78-30-1.35" crc="026aac18" map="10"/>
+      <part name="c78-31-1.36" crc="67ce23e8" map="01"/>
+    </interleave>
+    <part name="c78-34.42" crc="f2186943"/>
+    <part repeat="0x20000">FF</part>
+    <interleave output="32">
+      <part name="c78-10.12" crc="44b1897c" map="0021"/>
+      <part name="c78-11.11" crc="7db3d4a3" map="2100"/>
+    </interleave>
+    <interleave output="64">
+      <part name="c78-08.25" crc="6c725211" map="00000021"/>
+      <part name="c78-07.33" crc="9da00d5b" map="00002100"/>
+      <part name="c78-06.23" crc="8309e91b" map="00210000"/>
+      <part name="c78-05.31" crc="90001f68" map="21000000"/>
+    </interleave>
+    <part name="c78-04.3" crc="cc1aa37c"/>
+    <part name="c78-09.12" crc="0dbde6f5"/>
+    <part name="c78-12.33" crc="b0267404"/>
+    <part name="c78-13.46" crc="1b363aa2"/>
+    <part name="c78-14.31" crc="9cad4dfb"/>
+  </rom>
+  <rom index="1">
+    <part>02</part>
+  </rom>
+  <rom index="3">
+    <part>00 00 00 00 FF FF 00 04 00 04 00 01 00 FF 10 00 00 20 2C 90 01 90 00 10</part>
+  </rom>
+  <nvram index="4" size="400"/>
+</misterromdescription>
