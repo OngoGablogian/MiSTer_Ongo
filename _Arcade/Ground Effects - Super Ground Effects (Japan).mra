@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<misterromdescription>
+  <name>Ground Effects / Super Ground Effects (Japan)</name>
+  <setname>groundfx</setname>
+  <year>1992</year>
+  <manufacturer>Taito</manufacturer>
+  <rbf>KA_GroundEffects</rbf>
+  <mameversion>0289</mameversion>
+  <rotation>horizontal</rotation>
+  <buttons names="Accelerator,Brake,Shift Hi,Shift Low,Coin,Service" default="A,B,X,Y,Select,R"/>
+  <rom index="0" zip="groundfx.zip" md5="01dfa8d93af720ca19708c92616574a2">
+    <interleave output="32">
+      <part name="d51-24.79" crc="5caaa031" map="0001"/>
+      <part name="d51-23.61" crc="462e3c9b" map="0010"/>
+      <part name="d51-22.77" crc="b6b04d88" map="0100"/>
+      <part name="d51-21.59" crc="21ecde2b" map="1000"/>
+    </interleave>
+    <interleave output="16">
+      <part name="d51-29.54" crc="4b64f41d" map="01"/>
+      <part name="d51-30.56" crc="45f339fe" map="10"/>
+    </interleave>
+    <interleave output="32">
+      <part name="d51-08.35" crc="835b7a0f" map="0021"/>
+      <part name="d51-09.34" crc="6dabd83d" map="2100"/>
+    </interleave>
+    <interleave output="64">
+      <part name="d51-03.47" crc="629a5c99" map="00000012"/>
+      <part name="d51-04.48" crc="f49b14b7" map="00001200"/>
+      <part name="d51-05.49" crc="3a2e2cbf" map="00120000"/>
+      <part name="d51-06.50" crc="d33ce2a0" map="12000000"/>
+    </interleave>
+    <interleave output="16">
+      <part name="d51-07.51" crc="24b2f97d" map="12"/>
+    </interleave>
+    <interleave output="16">
+      <part name="d51-11.96" crc="fee5f5c6" map="01"/>
+      <part name="d51-10.95" crc="d5910604" map="10"/>
+    </interleave>
+    <part name="d51-12.97" crc="d630287b"/>
+    <part name="d51-13.7" crc="36921b8b"/>
+    <part name="d51-01.73" crc="92f09155"/>
+    <part repeat="0x400000">00</part>
+    <part name="d51-02.74" crc="20a9428f"/>
+  </rom>
+  <rom index="2" zip="groundfx.zip" md5="790f1a37c45f9e7650494010ac767e83">
+    <part name="93c46.164" crc="6f58851d"/>
+  </rom>
+  <nvram index="4" size="128"/>
+</misterromdescription>
