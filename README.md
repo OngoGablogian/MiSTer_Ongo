@@ -90,7 +90,6 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Hyperstone E1 (Vamphalf)](https://github.com/ppriest/Arcade-Vamphalf_MiSTer)                                                    |
 | [I, Robot](https://www.patreon.com/Meathax/posts/battletoads-and-172862509)                                                      |
 | [IGS PolyGame Master 2](https://github.com/decoryah/Arcade-IGSPGM2_MiSTer)                                                       |
-| [Ikki](https://www.patreon.com/Meathax/posts/fresh-meat-ikki-172031733)                                                          |
 | [Incredible Technologies 8-Bit Hardware](https://github.com/Gm0rk/ITech8_MiSTer)                                                 |
 | [Intrepid](https://misterfpga.org/viewtopic.php?t=10823)                                                                         |
 | [Jack Rabbit / Money Money](https://www.patreon.com/Meathax/posts/jack-rabbit-172788603)                                         |
