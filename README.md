@@ -305,10 +305,13 @@ main=MiSTer_Marty
 | [DoDonPachi (Ship Color No BGM)](https://epozzobon.it/re/ddonpach/patcher)                                                                    |
 | [DoDonPachi Trainer (v1.11)](https://github.com/alamone/ddonpachj-trainer)                                                                    |
 | [DoDonPachi Dai-Ou-Jou - Blue Label Arrange](https://retro-meister.github.io/ddpdoj-blue-label/)                                              |
+| [DoDonPachi Dai-Ou-Jou Black Label (2011.03.03 CONVERSION+)](https://ikotsu.blogspot.com/2012/05/dodonpachi-doj-black-label-save-hack.html)   |
+| [Espgaluda (2003.10.15 SAVEFIX VER)](https://ikotsu.blogspot.com/2015/01/espgaluda-save-hack.html)                                            |
 | [Flying Shark (Visibility Hack)](https://www.romhacking.net/hacks/9236/)                                                                      |
 | [Gradius II (ver.xh)](https://github.com/Toryalai1/Arcade_Offset/tree/main/release/_Arcade%20Offset/_Gradius%20II)                            |
 | [Ibara Kuro Black Label - Show Time](https://github.com/GalaxyBrian/Ibara_Showtime_Patcher)                                                   |
 | [Kana Kong Arcade (v1.01)](https://www.romhacking.net/hacks/6689)                                                                             |
+| [Ketsui - Kizuna Jigoku Tachi (2003.01.01. SAVEFIX VER)](https://ikotsu.blogspot.com/2012/08/ketsui-save-hack.html)                           |
 | [Mortal Kombat (rev 5.5) (Wolf Unit)](https://www.arcade-projects.com/threads/released-mk1-for-wolf-unit-boards.36522/)                       |
 | [Mortal Kombat II (rev L3.2W) (Wolf Unit)](https://www.arcade-projects.com/threads/released-mk2-for-wolf-unit-boards.34080/)                  |
 | [Muchi Muchi Pork! Roppaku](https://github.com/GalaxyBrian/Muchi_Muchi_Pork_Roppaku)                                                          |
