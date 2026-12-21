@@ -52,6 +52,7 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Bucky O'Hare](https://github.com/meathax/Bucky)                                                                                 |
 | [Capcom ZN-1](https://github.com/XelaNotPu/ZN1-Capcom_MiSTer)                                                                    |
 | [Capcom ZN-2](https://github.com/XelaNotPu/ZN2-Capcom_MiSTer)                                                                    |
+| [Cave CV1000](https://github.com/ika-musume/ikacore_CV1k)                                                                        |
 | [Century Video System](https://www.patreon.com/bazset/posts/century-video-16-173892812)                                          |
 | [Chack'n Pop](https://www.patreon.com/bazset/posts/chackn-pop-taito-173498656)                                                   |
 | [Chase H.Q.](https://github.com/KAXVI/MiSTerFPGA_KA-Core#chase-hq-1988)                                                          |
@@ -245,9 +246,6 @@ file_checking = 'exhaustive'
 ```
 
 > [!IMPORTANT]
-> * The included MRA files for the Cave CV1000 games require the user to obtain the core separately from [Raki](https://www.patreon.com/c/ikamusume/posts) on Patreon. Please support them and their ongoing development on this core.
-
-> [!IMPORTANT]
 > * For the Soyuz-Neon PC-11/16 (Uneon) core to function properly, you must add the lines below to your **`MiSTer.ini`** file.
 
 ```
@@ -297,7 +295,6 @@ main=MiSTer_Marty
 | :---: |
 | [Arcade Patches (strygo)](https://arcadepatches.com/)                                                                                         |
 | [Bubble Bobble Ultra (v1.0)](https://www.romhacking.net/hacks/754)                                                                            |
-| [Cave CV1000](https://www.patreon.com/c/ikamusume/posts)                                                                                      |
 | [Cave CV1000 Practice ROMs](https://blog.kasaski.dev/2026/10/02/kasaskis-CV1000-practice-roms)                                                |
 | [Chuckie Egg](https://arlagames.itch.io/chuckie-egg-arcade)                                                                                   |
 | [Dangun Feveron (No Discomen) (v1.0)](https://www.romhacking.net/hacks/7544)                                                                  |
