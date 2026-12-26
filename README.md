@@ -306,6 +306,7 @@ main=MiSTer_Marty
 | [Espgaluda (2003.10.15 SAVEFIX VER)](https://ikotsu.blogspot.com/2015/01/espgaluda-save-hack.html)                                            |
 | [Flying Shark (Visibility Hack)](https://www.romhacking.net/hacks/9236/)                                                                      |
 | [Gradius II (ver.xh)](https://github.com/Toryalai1/Arcade_Offset/tree/main/release/_Arcade%20Offset/_Gradius%20II)                            |
+| [Guwange: Omen](https://github.com/psomashekar/guwange-omen-release)                                                                          |
 | [Ibara Kuro Black Label - Show Time](https://github.com/GalaxyBrian/Ibara_Showtime_Patcher)                                                   |
 | [Kana Kong Arcade (v1.01)](https://www.romhacking.net/hacks/6689)                                                                             |
 | [Ketsui - Kizuna Jigoku Tachi (2003.01.01. SAVEFIX VER)](https://ikotsu.blogspot.com/2012/08/ketsui-save-hack.html)                           |
