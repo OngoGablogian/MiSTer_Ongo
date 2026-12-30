@@ -148,6 +148,7 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Night Striker](https://github.com/KAXVI/MiSTerFPGA_KA-Core#night-striker-1989)                                                  |
 | [Nintendo 64 (Turbo)](https://github.com/MiSTer-devel/N64_MiSTer/tree/main/releases_turbo)                                       |
 | [Nintendo 8080](https://www.patreon.com/Meathax/posts/sheriff-sf-space-172141521)                                                |
+| [Nintendo DS](https://discord.com/channels/647909397477195803/1315734482317344860)                                               |
 | [Nintendo Entertainment System (Monochrome)](https://x.com/iequalshane/status/1702385984053109018?s=20)                          |
 | [Nintendo Entertainment System (PC10 PPU Emphasis)](https://x.com/iequalshane/status/1714695850910175269?s=20)                   |
 | [Nintendo Entertainment System (RF)](https://x.com/iequalshane/status/1619921884682002433?s=20)                                  |
