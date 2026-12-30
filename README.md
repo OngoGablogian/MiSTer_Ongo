@@ -65,7 +65,6 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Deniam-16](https://github.com/kyledlester/Deniam_MiSTer_FPGA)                                                                   |
 | [Devastators / The Main Event](https://www.patreon.com/Meathax/posts/devastators-main-172711008)                                 |
 | [Diamond Run](https://www.patreon.com/bazset/posts/diamond-run-1989-173025505)                                                   |
-| [Double Axle / Power Wheels](https://github.com/KAXVI/MiSTerFPGA_KA-Core#power-wheels--double-axle-1991)                         |
 | [Dr. Micro](https://github.com/meathax/drmicro)                                                                                  |
 | [DVK MC1201](https://github.com/xolod79/MC1201)                                                                                  |
 | [Electronic Devices Italy / Ecogames Hardware](https://www.patreon.com/Meathax/posts/s-p-y-special-y-172508459)                  |
@@ -166,7 +165,6 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Pushman](https://www.patreon.com/bazset/posts/pushman-1990-172953620)                                                           |
 | [R-Shark / Super-X (Dooyong)](https://github.com/kyledlester/R_Shark_Super_X_MiSTer)                                             |
 | [Race Drivin'](https://github.com/djb-rh/Arcade-RaceDrivin_MiSTer)                                                               |
-| [Racing Beat](https://github.com/KAXVI/MiSTerFPGA_KA-Core#racing-beat-1991)                                                      |
 | [Reaktor](https://www.patreon.com/bazset/posts/reaktor-1987-172959189)                                                           |
 | [Return of the Jedi](https://github.com/Usquebagh/Arcade-Jedi_MiSTer)                                                            |
 | [Round Up 5 - Super Delta Force](https://www.patreon.com/bazset/posts/round-up-5-super-174367571)                                |
@@ -197,7 +195,6 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Sony ZN-1](https://github.com/XelaNotPu/ZN1_MiSTer)                                                                             |
 | [Soyuz-Neon PC-11/16 (Uneon)](https://github.com/xolod79/UNEON)                                                                  |
 | [SparcStation 5](https://github.com/Grabulosaure/ss)                                                                             |
-| [Special Criminal Investigation / S.C.I.](https://github.com/KAXVI/MiSTerFPGA_KA-Core#special-criminal-investigation--sci-1989)  |
 | [Spinal Breakers](https://www.patreon.com/Meathax/posts/spinal-breakers-174228962)                                               |
 | [Stinger](https://www.patreon.com/bazset/posts/stinger-seibu-173854537)                                                          |
 | [Stone Ball](https://www.patreon.com/Meathax/posts/stone-ball-chase-171312474)                                                   |
