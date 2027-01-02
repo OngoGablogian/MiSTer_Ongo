@@ -55,7 +55,6 @@ db_url = https://raw.githubusercontent.com/OngoGablogian/MiSTer_Ongo/db/db.json.
 | [Cave CV1000](https://github.com/ika-musume/ikacore_CV1k)                                                                        |
 | [Century Video System](https://www.patreon.com/bazset/posts/century-video-16-173892812)                                          |
 | [Chack'n Pop](https://www.patreon.com/bazset/posts/chackn-pop-taito-173498656)                                                   |
-| [Chase H.Q.](https://github.com/KAXVI/MiSTerFPGA_KA-Core#chase-hq-1988)                                                          |
 | [Continental Circus](https://github.com/KAXVI/MiSTerFPGA_KA-Core#continental-circus-1987)                                        |
 | [Daikaiju no Gyakushu (Giant Monster Counterattack)](https://www.patreon.com/Meathax/posts/daikaiju-no-173613372)                |
 | [Data East Liberation Hardware](https://www.patreon.com/Meathax/posts/boomer-rangr-b-172526836)                                  |
